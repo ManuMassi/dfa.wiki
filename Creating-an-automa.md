@@ -33,4 +33,8 @@ This method can be used in 3 different ways:
 You can specify custom names for your states by using the field _**custom_states**_ of the constructor, and pass a list containing the custom states:
 
 ```python
+dfa = DFA(4, start='state0', finals=['state1'], custom_states=['state0', 'state1']
+dfa.set_transition('state0', ('a', 'state1')
 ```
+
+
