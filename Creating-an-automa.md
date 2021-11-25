@@ -29,7 +29,7 @@ This method can be used in 3 different ways:
        my_dfa.set_transition(state=0, event='a', nextState=1) # For NFAs is the same
     ```
 
-## Custom state names
+## Custom states
 You can specify custom names for your states by using the field _**custom_states**_ of the constructor, and pass a list containing the custom states:
 
 ```python
