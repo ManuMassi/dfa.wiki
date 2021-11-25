@@ -37,4 +37,4 @@ dfa = DFA(4, start='state0', finals=['state1'], custom_states=['state0', 'state1
 dfa.set_transition('state0', ('a', 'state1')
 ```
 
-
+[Next page - Utils](https://github.com/ManuMassi/dfa/wiki/Utils)
