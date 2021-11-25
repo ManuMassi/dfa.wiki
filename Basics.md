@@ -30,3 +30,4 @@ The most important attributes that you can access are:
 - **_states_**: the set of states of the automata -> set
 - **_alphabet_**: the alphabet of the automata -> set
 
+[Next page - Creating a dfa](https://github.com/ManuMassi/dfa/wiki/Creating-an-automa)
